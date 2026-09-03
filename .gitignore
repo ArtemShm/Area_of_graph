@@ -1,0 +1,19 @@
+﻿# Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docview
+
+# Build output
+bin/
+obj/
+x86/
+Release/
+
+# Compiled files
+*.exe
+*.obj
+*.ilk
+*.exp
+*.lib

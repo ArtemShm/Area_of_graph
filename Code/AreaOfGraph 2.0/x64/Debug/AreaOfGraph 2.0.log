@@ -1,0 +1,34 @@
+﻿  console_renderer.cpp
+  game.cpp
+  graph.cpp
+  graph_manager.cpp
+C:\Users\№1\Desktop\AreaOfGraph 2.0\AreaOfGraph 2.0\graph_manager.cpp(59,71): warning C4267: аргумент: преобразование из "size_t" в "_Ty"; возможна потеря данных
+C:\Users\№1\Desktop\AreaOfGraph 2.0\AreaOfGraph 2.0\graph_manager.cpp(59,71): warning C4267:         with
+C:\Users\№1\Desktop\AreaOfGraph 2.0\AreaOfGraph 2.0\graph_manager.cpp(59,71): warning C4267:         [
+C:\Users\№1\Desktop\AreaOfGraph 2.0\AreaOfGraph 2.0\graph_manager.cpp(59,71): warning C4267:             _Ty=int
+C:\Users\№1\Desktop\AreaOfGraph 2.0\AreaOfGraph 2.0\graph_manager.cpp(59,71): warning C4267:         ]
+C:\Users\№1\Desktop\AreaOfGraph 2.0\AreaOfGraph 2.0\graph_manager.cpp(60,69): warning C4267: аргумент: преобразование из "size_t" в "_Ty"; возможна потеря данных
+C:\Users\№1\Desktop\AreaOfGraph 2.0\AreaOfGraph 2.0\graph_manager.cpp(60,69): warning C4267:         with
+C:\Users\№1\Desktop\AreaOfGraph 2.0\AreaOfGraph 2.0\graph_manager.cpp(60,69): warning C4267:         [
+C:\Users\№1\Desktop\AreaOfGraph 2.0\AreaOfGraph 2.0\graph_manager.cpp(60,69): warning C4267:             _Ty=int
+C:\Users\№1\Desktop\AreaOfGraph 2.0\AreaOfGraph 2.0\graph_manager.cpp(60,69): warning C4267:         ]
+C:\Users\№1\Desktop\AreaOfGraph 2.0\AreaOfGraph 2.0\graph_manager.cpp(212,30): warning C4267: аргумент: преобразование из "size_t" в "_Ty"; возможна потеря данных
+C:\Users\№1\Desktop\AreaOfGraph 2.0\AreaOfGraph 2.0\graph_manager.cpp(212,30): warning C4267:         with
+C:\Users\№1\Desktop\AreaOfGraph 2.0\AreaOfGraph 2.0\graph_manager.cpp(212,30): warning C4267:         [
+C:\Users\№1\Desktop\AreaOfGraph 2.0\AreaOfGraph 2.0\graph_manager.cpp(212,30): warning C4267:             _Ty=int
+C:\Users\№1\Desktop\AreaOfGraph 2.0\AreaOfGraph 2.0\graph_manager.cpp(212,30): warning C4267:         ]
+C:\Users\№1\Desktop\AreaOfGraph 2.0\AreaOfGraph 2.0\graph_manager.cpp(213,69): warning C4267: аргумент: преобразование из "size_t" в "_Ty"; возможна потеря данных
+C:\Users\№1\Desktop\AreaOfGraph 2.0\AreaOfGraph 2.0\graph_manager.cpp(213,69): warning C4267:         with
+C:\Users\№1\Desktop\AreaOfGraph 2.0\AreaOfGraph 2.0\graph_manager.cpp(213,69): warning C4267:         [
+C:\Users\№1\Desktop\AreaOfGraph 2.0\AreaOfGraph 2.0\graph_manager.cpp(213,69): warning C4267:             _Ty=int
+C:\Users\№1\Desktop\AreaOfGraph 2.0\AreaOfGraph 2.0\graph_manager.cpp(213,69): warning C4267:         ]
+C:\Users\№1\Desktop\AreaOfGraph 2.0\AreaOfGraph 2.0\graph_manager.cpp(214,73): warning C4267: аргумент: преобразование из "size_t" в "_Ty"; возможна потеря данных
+C:\Users\№1\Desktop\AreaOfGraph 2.0\AreaOfGraph 2.0\graph_manager.cpp(214,73): warning C4267:         with
+C:\Users\№1\Desktop\AreaOfGraph 2.0\AreaOfGraph 2.0\graph_manager.cpp(214,73): warning C4267:         [
+C:\Users\№1\Desktop\AreaOfGraph 2.0\AreaOfGraph 2.0\graph_manager.cpp(214,73): warning C4267:             _Ty=int
+C:\Users\№1\Desktop\AreaOfGraph 2.0\AreaOfGraph 2.0\graph_manager.cpp(214,73): warning C4267:         ]
+  main.cpp
+  mini_game.cpp
+  room.cpp
+  Создание кода...
+  AreaOfGraph 2.0.vcxproj -> C:\Users\№1\Desktop\AreaOfGraph 2.0\x64\Debug\AreaOfGraph 2.0.exe
