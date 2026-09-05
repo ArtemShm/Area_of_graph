@@ -12,7 +12,6 @@ x86/
 Release/
 
 # Compiled files
-*.exe
 *.obj
 *.ilk
 *.exp
